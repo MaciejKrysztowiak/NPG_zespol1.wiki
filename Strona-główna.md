@@ -6,6 +6,6 @@ Witaj na wiki projektu Kalkulatora Macierzy. W tym miejscu znajdują się wszyst
 
 Tutaj opisane zostały podstawowe założenia projektu
 
-## [Funkcjonalności]
+## [Funkcjonalności](https://github.com/MKrysz/NPG_zespol1.wiki.git)
 
 ## [DRUGI ROZDZIAŁ]
