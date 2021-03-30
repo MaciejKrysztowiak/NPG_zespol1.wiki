@@ -6,4 +6,6 @@ Witaj na wiki projektu Kalkulatora Macierzy. W tym miejscu znajdują się wszyst
 
 Tutaj opisane zostały podstawowe założenia projektu
 
+## [Funkcjonalności]
+
 ## [DRUGI ROZDZIAŁ]
