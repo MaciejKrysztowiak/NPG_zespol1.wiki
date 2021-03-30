@@ -6,7 +6,7 @@ Witaj na wiki projektu Kalkulatora Macierzy. W tym miejscu znajdują się wszyst
 
 Tutaj opisane zostały podstawowe założenia projektu
 
-## [Funkcjonalności kalkulatora](https://github.com/MKrysz/NPG_zespol1.wiki.git)
+## [Funkcjonalności kalkulatora](https://github.com/MKrysz/NPG_zespol1/wiki/Funkcjonalności kalkulatora)
 Opis funkcjonalności kalkulatora macierzy
 
 ## [DRUGI ROZDZIAŁ]
