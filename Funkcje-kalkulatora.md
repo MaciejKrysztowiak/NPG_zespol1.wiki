@@ -13,7 +13,7 @@ Są to podstawowe funkcje, których implementacja jest konieczna dla prawidłowe
 ## Funkcje pamięci
 
 ### 2. Pamięć ostatnich 10 operacji
-Jest to funkcja pozwalająca na stworzenie bazy danach zawierającej wykonane już obliczenia. 
+Jest to funkcja pozwalająca na stworzenie bazy danych zawierającej wykonane już obliczenia. 
 ### 3. Odwołanie się do zapamiętanego zadania
 Funkcja ta wykorzystuje bazę danych wykonaną poprzednio. Celem jej jest ułatwienie obliczeń, gdy potrzebne okaże się wykonanie jakiegoś działania jeszcze raz (na przykład aby sprawdzić poprawność działania kalkulatora). 
 ### 4. Czyszczenie pamięci
