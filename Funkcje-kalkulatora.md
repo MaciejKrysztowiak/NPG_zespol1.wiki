@@ -21,7 +21,7 @@ Funkcja ta pozwala na wyczyszczenia pamięci kalkulatora. Może się okazać prz
 
 ## Funkcje dodatkowe
 
-### 5. Wyczytanie macierzy z pliku
+### 5. Wczytanie macierzy z pliku
 Jest to funkcja bardzo poręczna, gdyż pozwala na pominięcie etapu żmudnego przepisywania macierzy, w którym to możliwe jest popełnienie błędu. Zatem usuwamy dzięki temu ewentualne nieprzyjemne konsekwencje błędu ludzkiego
 ### 6. Propozycja zespołu: obliczanie wyznacznika
 Funkcja ta pozwala na wykonanie dodatkowej operacji obliczenia wyznacznika. Jest ona o tyle różna od tej z punktu 1, że wymaga tylko jednej macierzy wejściowej.
