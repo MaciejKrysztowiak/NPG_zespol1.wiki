@@ -14,8 +14,6 @@ Ten podzespół ma na celu stworzenie [interfejsu graficznego](https://pl.wikipe
 
 W skład tego podzespołu weszli:
 
-Maciej Krysztowiak
-
 Natalia Książek
 
 Grzegorz Kukiełka
@@ -28,7 +26,7 @@ W skład tego podzespołu weszli:
 
 Dariusz Królicki
 
-Karol Leżuch
+Maciej Krysztowiak
 
 ## Dokumentacja
 
