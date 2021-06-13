@@ -1,0 +1,1 @@
+Dokumentacja podsumowująca pracę zespołu odpowiedzialnego za stworzenie frontend-u Kalkulatora Macierzy.
