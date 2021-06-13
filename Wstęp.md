@@ -28,7 +28,13 @@ W skład tego podzespołu weszli:
 
 Dariusz Królicki
 
+Karol Leżuch
+
+## Dokumentacja
+
+Prowadzenie dokumentacji związanej z pracą zespołu oraz nadzorowanie postępów.
+
 Julia Krysiak
 
-Karol Leżuch
+Karol Leżuch 
 
