@@ -6,7 +6,7 @@ Jak wiadomo obliczenia na macierzach są czasochłonne, gdy trzeba je wykonywać
 
 # Podział na podzespoły
 
-W celu zoptymalizowania prac nasz zespół podzielił się na dwa podzespoły zajmujące się przypisanymi do nich częściami aplikacji
+W celu zoptymalizowania prac nasz zespół podzielił się na trzy podzespoły zajmujące się przypisanymi do nich częściami aplikacji
 
 ## Frontend
 
