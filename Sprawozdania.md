@@ -16,3 +16,5 @@
 [Karol Leżuch](https://docs.google.com/document/d/1OJYvDNIwUEAblj69NtzxjYohzrDt5HXbNtfI6HS2VZg/edit)
 
 [Dariusz Królicki](https://docs.google.com/document/d/1H_0eTsOPhCYPtuvVRy3QiId79aBqJj8iJCwXOH85o9E/edit?usp=sharing)
+
+[Julia Krysiak](https://aghedupl-my.sharepoint.com/:w:/g/personal/julkrysiak_student_agh_edu_pl/EbsBfo9GQIFHu2vWEmn35qYBxb3H2EmVE-6NhYtxXbGCfg?e=tVwC3a)
