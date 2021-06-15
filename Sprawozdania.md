@@ -3,13 +3,13 @@
 
 [08.04](https://aghedupl-my.sharepoint.com/:w:/g/personal/julkrysiak_student_agh_edu_pl/EbnbIGmtY8dPrpkBWBYJPJMBOrQdFNjM77JdkprrUmBY-Q?e=SeAnpS)
 
-[28.04](https://aghedupl-my.sharepoint.com/:w:/r/personal/julkrysiak_student_agh_edu_pl/Documents/sprawozdanie_28_04.docx?d=w49f754308d15472bba3ae3eeff790038&csf=1&web=1&e=6gXiSY)
+[28.04](https://aghedupl-my.sharepoint.com/:w:/g/personal/julkrysiak_student_agh_edu_pl/ETBU90kVjStHujrj7v95ADgBOGfRJBmpsmg2wLPQxm9fug?e=Zsy2qo)
 
-[26.05](https://aghedupl-my.sharepoint.com/:w:/r/personal/julkrysiak_student_agh_edu_pl/Documents/sprawozdanie%2026.05.2021.docx?d=w5bc24de3fcfb49b298bbdf057f0bc9ef&csf=1&web=1&e=lcNPsc)
+[26.05](https://aghedupl-my.sharepoint.com/:w:/g/personal/julkrysiak_student_agh_edu_pl/EeNNwlv7_LJJmLvfBX8Lye8BWlAF3RGF0W_OnKxcxEYqLw?e=w5mrf2)
 
-[03.06](https://aghedupl-my.sharepoint.com/:w:/r/personal/julkrysiak_student_agh_edu_pl/Documents/sprawozdanie_03_06.docx?d=w54cc49e347164408bd2f1c0a654dd2da&csf=1&web=1&e=dQaqQO)
+[03.06](https://aghedupl-my.sharepoint.com/:w:/g/personal/julkrysiak_student_agh_edu_pl/EeNJzFQWRwhEvS8cCmVN0toBc4S01f2oMBk-XS7APnfvqQ?e=a9I7qA)
 
-[15.06](https://aghedupl-my.sharepoint.com/:w:/r/personal/julkrysiak_student_agh_edu_pl/Documents/sprawozdanie_15_06.docx?d=w0958966f8a0140bd9f67800af6769417&csf=1&web=1&e=qi4Yjh)
+[15.06](https://aghedupl-my.sharepoint.com/:w:/g/personal/julkrysiak_student_agh_edu_pl/EW-WWAkBir1An2eACvZ2lBcB5dcUMbPj1zz1Oi1vwtK59g?e=tVtf9p)
 
 ## Tutaj znajdują się sprawozdania z przebiegu projektu
 [Sprawozdanie podsumowujące projekt na dzień 26.05.2021](https://docs.google.com/document/d/1-HwF00G-0Q4paxUfJ6H9cvVUsWPFJS4VHqPgZqNZAGs/edit)
