@@ -10,6 +10,7 @@
 
 ## Sprawozdania każdego dewelopera
 [Natalia Książek](https://docs.google.com/document/d/1xi1y2UWOll3KAFCA2K_3DnBVkmsrrHWrqFZ6MysgOHQ/edit?usp=sharing)
+
 [Maciej Krysztowiak](https://docs.google.com/document/d/1rkNPsDi88z5zlGRUAY5wx5zYaXl7ZmbfjcWGDk2y9lQ/edit?usp=sharing)
 
 
