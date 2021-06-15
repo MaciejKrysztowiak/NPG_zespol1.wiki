@@ -21,7 +21,7 @@ Funkcja ta wykorzystuje bazę danych wykonaną poprzednio. Celem jej jest ułatw
 ### 4. Czyszczenie pamięci
 Funkcja ta pozwala na wyczyszczenia pamięci kalkulatora. Może się okazać przydatna, gdy zajdzie potrzeba usunięcia z pamięci przeprowadzonych wcześniej obliczeń
 
-Postanowiono, że funkcjami pamięci zajmnie się Dariusz Królicki do dnia 28.05.2021.
+Postanowiono, że funkcjami pamięci zajmie się Dariusz Królicki i Karol Leżuch do dnia 28.05.2021.
 ## Funkcje dodatkowe
 
 ### 5. Wczytanie macierzy z pliku
