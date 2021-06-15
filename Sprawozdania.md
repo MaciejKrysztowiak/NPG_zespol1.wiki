@@ -13,4 +13,4 @@
 
 [Maciej Krysztowiak](https://docs.google.com/document/d/1rkNPsDi88z5zlGRUAY5wx5zYaXl7ZmbfjcWGDk2y9lQ/edit?usp=sharing)
 
-
+[Karol Leżuch](https://docs.google.com/document/d/1OJYvDNIwUEAblj69NtzxjYohzrDt5HXbNtfI6HS2VZg/edit)
