@@ -1,4 +1,4 @@
-## Sprawozdanie z dnia 25.03
+## Sprawozdania ze spotkań
 [25.03](https://aghedupl-my.sharepoint.com/:w:/g/personal/julkrysiak_student_agh_edu_pl/EY38wgP_RYFHuaLtNHVy7-MBOMH-N8w9ZE_9V-CPFWGO1w?e=dPw8mD)
 
 ## Tutaj znajdują się sprawozdania z przebiegu projektu
