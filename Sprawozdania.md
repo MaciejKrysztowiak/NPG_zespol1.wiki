@@ -9,6 +9,8 @@
 
 [03.06](https://aghedupl-my.sharepoint.com/:w:/r/personal/julkrysiak_student_agh_edu_pl/Documents/sprawozdanie_03_06.docx?d=w54cc49e347164408bd2f1c0a654dd2da&csf=1&web=1&e=dQaqQO)
 
+[15.06](https://aghedupl-my.sharepoint.com/:w:/r/personal/julkrysiak_student_agh_edu_pl/Documents/sprawozdanie_15_06.docx?d=w0958966f8a0140bd9f67800af6769417&csf=1&web=1&e=qi4Yjh)
+
 ## Tutaj znajdują się sprawozdania z przebiegu projektu
 [Sprawozdanie podsumowujące projekt na dzień 26.05.2021](https://docs.google.com/document/d/1-HwF00G-0Q4paxUfJ6H9cvVUsWPFJS4VHqPgZqNZAGs/edit)
 
